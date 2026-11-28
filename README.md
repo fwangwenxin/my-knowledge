@@ -20,3 +20,9 @@
 1. 在 [`inbox/`](inbox/) 新建 Markdown 文件，先记录问题、想法或资料链接。
 2. 整理时用便于搜索的问题或主题作为文件名，把结论和可复用的步骤写在前面。
 3. 将文件移到对应目录，补上来源和相关笔记的相对链接。
+
+## 本地预览
+
+使用 Node.js 22，依次运行 `npm ci` 和 `npm run dev`，打开 [本地知识库](http://localhost:3000/my-knowledge/)。
+
+网站使用 Nextra 文档主题。站内页面位于 `app/`，`npm run build` 会生成静态站点与搜索索引。推送到 `main` 后由 GitHub Actions 发布。
